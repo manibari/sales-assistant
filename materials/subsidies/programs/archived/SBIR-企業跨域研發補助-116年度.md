@@ -16,8 +16,8 @@ industry_tags: [科技業, 製造業, 全產業]
 company_size: sme
 reference_url: "https://sbir.org.tw/cross/notice_content?id=12468"
 source_id: sbir
-last_scraped: "2026-11-12"
-status: active
+last_scraped: "2026-12-14"
+status: expired
 ---
 
 # SBIR 企業跨域研發補助（116年度 深科技驅動中小企業跨域創新計畫）

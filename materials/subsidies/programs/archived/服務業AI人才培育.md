@@ -13,7 +13,7 @@ company_size: all
 reference_url: "https://www.sme.gov.tw/drsme/drsme/Plan/plan_more?id=59506057d8604c32ab02c749b7052386"
 source_id: "DRSME"
 last_scraped: "2026-08-24"
-status: active
+status: expired
 ---
 
 # 服務業AI人才培育

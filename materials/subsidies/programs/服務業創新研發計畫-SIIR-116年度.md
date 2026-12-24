@@ -12,7 +12,7 @@ industry_tags: [服務業, 零售業, 科技業]
 company_size: all
 reference_url: "https://gcis.nat.gov.tw/neo-s/Web/News_Content.aspx?p=dfca5a74-c240-4134-a73d-37c6024a83eb"
 source_id: siir
-last_scraped: "2026-12-21"
+last_scraped: "2026-12-24"
 status: active
 ---
 

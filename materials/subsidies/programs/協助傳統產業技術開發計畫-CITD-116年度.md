@@ -12,7 +12,7 @@ industry_tags: [製造業, 科技業, 服務業, 設計業]
 company_size: all
 reference_url: "https://keid.nat.gov.tw/citdweb/Web/CITD_index.aspx"
 source_id: "CITD"
-last_scraped: "2026-12-21"
+last_scraped: "2026-12-24"
 status: active
 ---
 
